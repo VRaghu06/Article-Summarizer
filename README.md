@@ -1,3 +1,4 @@
+
 # News Article Summarizer
 
 ## Overview
@@ -106,6 +107,7 @@ http://localhost:8000/docs
 - Multi-Article comparison
 - Sentiment Analysis integration
 - Support for Additional summarization models
+
 
 
 
